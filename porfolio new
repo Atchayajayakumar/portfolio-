@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <style>
+        body {
+            margin-top: auto;
+            height:40px;     
+            background-color: #270101;
+            background-image:linear gradient(315deg, #7c0c0c 0%, #6f0909 74%);
+            background-size: no -repeat;
+            
+        
+        }
+        .portfolio {
+            max-width:5 px;
+            margin: 5px ;
+            padding: 20px;
+            background-color: #0dc5bf;
+            box-shadow: 0 0 10px rgba;
+            
+            
+        }
+        h1 {
+        color: #6f0909;
+       
+        
+           
+        }
+        p {
+            color: #111f1f;
+           padding: 10px;
+            
+        }
+        ul {
+            list-style-type: none;
+            padding: 0px;
+        }
+        li {
+            background-color: #28788d;
+            margin: 60px ;
+            padding: 60px;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="portfolio">
+        <h1>My portfolio</h1>
+        <p> INTRODUCTION OF MY SELF </p>
+        <ul>
+           <div class="portfolio">
+           <li>ABOUT ME <br></br>
+                lorem ipsum dolor sit amet consectetur adipisicing elit. Quia id sapiente provident a dolores error quos debitis maiores at labore, inventore incidunt quis temporibus delectus facilis nobis quibusdam voluptatum! Modi
+            <li>CAREER OBJECTIVE<br></br>
+                lorem ipsum dolor sit amet consectetur adipisicing elit. Quia id sapiente provident a dolores error quos debitis maiores at labore, inventore incidunt quis temporibus delectus facilis nobis quibusdam voluptatum! Modi!
+            </li>
+            <li>PROFESSIONAL EXPERIENCE<br></br>
+                lorem ipsum dolor sit amet consectetur adipisicing elit. Quia id sapiente provident a dolores error quos debitis maiores at labore, inventore incidunt quis temporibus delectus facilis nobis quibusdam voluptatum! Modi!
+            </li>
+            <li>CONTACT INFORMATION<br></br>
+                lorem ipsum dolor sit amet consectetur adipisicing elit. Quia id sapiente provident a dolores error quos debitis maiores at labore, inventore incidunt quis temporibus delectus facilis nobis quibusdam voluptatum! Modi!
+            </li>
+            
+        </ul>
+
+</body>
+</html>
